@@ -6,6 +6,15 @@
     <description>Updates for Recap</description>
     <language>en</language>
     <item>
+      <title>Version 1.5</title>
+      <pubDate>Fri, 04 Dec 2026 11:50:00 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>New in Recap 1.5:</p><ul><li><b>What did I miss?</b> Catch up on the last 3, 5 or 10 minutes of a call, or the whole call so far, from the recording pill. Each catch-up is kept with the recap.</li><li>One box to search or ask: press ⌘J anywhere, find a recap as you type, or press Return to ask this recap, this project, this space or everything.</li><li>Answers link to the exact moment in the call, with follow-ups.</li><li>Project memory: who's involved, what's decided and what's still open, saved on your Mac.</li><li>Cleaner, easier-to-read text.</li><li>General bug fixes and performance improvements.</li></ul>]]></description>
+      <enclosure url="https://github.com/cobuild-labs/recap/releases/download/v1.5/Recap.dmg" sparkle:edSignature="41tx1LVROpQsiDHkO4FoZsWgOS/YdSRbg/pu3cnvOS9/zcP8mBMStYy+PdBSIj9T+oJOPrpGWQLziR59/rMDAg==" length="10815320" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.4</title>
       <pubDate>Tue, 17 Nov 2026 02:00:00 +0000</pubDate>
       <sparkle:version>6</sparkle:version>
