@@ -6,6 +6,15 @@
     <description>Updates for Recap</description>
     <language>en</language>
     <item>
+      <title>Version 1.6</title>
+      <pubDate>Fri, 04 Dec 2026 13:40:00 +0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>New in Recap 1.6:</p><ul><li><b>Projects:</b> what used to be spaces are now projects. Keep a project's recaps and notes together, add a line on what it's about, and give the AI instructions for how to help there.</li><li><b>Ask Recap in one panel:</b> press ⌘J anywhere. Answers appear right in the panel, with the steps it took, sources that jump to the moment, suggested follow-ups and a follow-up box.</li><li><b>AI chats:</b> every question you ask is kept. Reopen, carry on, or save any chat as a page.</li><li>Sharper answers: the most relevant recaps are read first.</li><li>General bug fixes and performance improvements.</li></ul>]]></description>
+      <enclosure url="https://github.com/cobuild-labs/recap/releases/download/v1.6/Recap.dmg" sparkle:edSignature="C7Wn5KEB8bAVTyhwnAPhGfuJmthFeJi92z1JIdbTz9crwEi8aFkFTfuqGtNXy/ycgSCF3Pu8LihKyNmvrfh4AA==" length="11165149" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.5</title>
       <pubDate>Fri, 04 Dec 2026 11:50:00 +0000</pubDate>
       <sparkle:version>7</sparkle:version>
