@@ -6,6 +6,15 @@
     <description>Updates for Recap</description>
     <language>en</language>
     <item>
+      <title>Version 1.7</title>
+      <pubDate>Fri, 11 Dec 2026 16:30:00 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>New in Recap 1.7:</p><ul><li>Every AI feature (summaries, Ask Recap, follow-up emails and project memory) runs on the built-in AI, with nothing to set up.</li><li>Transcripts are improved on your Mac with Whisper, so your call audio never leaves your computer.</li><li>General bug fixes and performance improvements.</li></ul>]]></description>
+      <enclosure url="https://github.com/cobuild-labs/recap/releases/download/v1.7/Recap.dmg" sparkle:edSignature="OP3syiMJM0DfY8FupTfaPws2mSzHZ+wGDc++PEBPUIU7gUqdlQasgOjA2Hk0yQIo9TI89MjEnWcFj69+16hnBA==" length="12150454" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.6</title>
       <pubDate>Fri, 04 Dec 2026 13:40:00 +0000</pubDate>
       <sparkle:version>8</sparkle:version>
