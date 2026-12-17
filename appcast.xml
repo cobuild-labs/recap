@@ -6,6 +6,15 @@
     <description>Updates for Recap</description>
     <language>en</language>
     <item>
+      <title>Version 1.8</title>
+      <pubDate>Thu, 17 Dec 2026 09:30:00 +0000</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>New in Recap 1.8:</p><ul><li>Clean up a transcript with AI: misheard words and names fixed, filler removed, proper punctuation. The original is always kept.</li><li>Import a recording (m4a, mp3, wav, mp4, mov) and Recap turns it into text on your Mac.</li><li>Sign in with Google or email to use AI. One sign-in covers every CoBuild app on your Mac.</li><li>General bug fixes and performance improvements.</li></ul>]]></description>
+      <enclosure url="https://github.com/cobuild-labs/recap/releases/download/v1.8/Recap.dmg" sparkle:edSignature="eXL/Mv2t+Roit/SwC/Wj+wt6EO9moeQlWw9d59tqeIho63sNrXVrsiR4dh0Iq7uQv1CdvtXTFb8eRETCfFKWBw==" length="12474066" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.7</title>
       <pubDate>Fri, 11 Dec 2026 16:30:00 +0000</pubDate>
       <sparkle:version>9</sparkle:version>
